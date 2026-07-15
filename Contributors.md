@@ -1,4 +1,4 @@
-[your name] @yourhandle
-X: @yourhandle | LinkedIn: /in/yourhandle | Discord: yourhandle#0000
+Faith Ogendi @[BriannaFaith](https://github.com/BriannaFaith)
+|LinkedIn:@[FaithOgendi](https://www.linkedin.com/in/faith-ogendi-003953230/)| Discord: faith_brianna
 
-"why I'm here ..."
+I am here to learn bitcoin development.
